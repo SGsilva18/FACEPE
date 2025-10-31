@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Portal da Prefeitura - Atendimento inteligente ao cidadão com IA">
+    <title>Portal da Prefeitura | Atendimento Inteligente</title>
+    <link rel="stylesheet" href="assets/prefeitura/prefeitura.css">
+    <script src="https://kit.fontawesome.com/f527ee9b29.js" crossorigin="anonymous"></script>
+</head>
+
+<body>
+    <!-- Header -->
+    <header class="header-prefeitura">
+        <nav class="nav-prefeitura">
+            <div class="nav-container">
+                <div class="logo-section">
+                    <i class="fas fa-landmark"></i>
+                    <h1>Prefeitura Digital</h1>
+                </div>
+                <ul class="nav-menu">
+                    <li><a href="#inicio" class="active">Início</a></li>
+                    <li><a href="#servicos">Serviços</a></li>
+                    <li><a href="#noticias">Notícias</a></li>
+                    <li><a href="#contato">Contato</a></li>
+                </ul>
+                <button class="menu-toggle" id="menuToggle">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero-section" id="inicio">
+        <div class="hero-content">
+            <div class="hero-text">
+                <h2>Atendimento Inteligente ao Cidadão</h2>
+                <p>Utilize nossa assistente virtual com IA para resolver suas demandas de forma rápida e eficiente</p>
+                <div class="hero-buttons">
+                    <button class="btn-primary" id="abrirChat">
+                        <i class="fas fa-robot"></i> Falar com a IA
+                    </button>
+                    <button class="btn-secondary" id="verServicos">
+                        <i class="fas fa-list"></i> Ver Serviços
+                    </button>
+                </div>
+            </div>
+            <div class="hero-image">
+                <div class="ai-illustration">
+                    <i class="fas fa-brain"></i>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Estatísticas -->
+    <section class="stats-section">
+        <div class="stats-container">
+            <div class="stat-card">
+                <i class="fas fa-users"></i>
+                <h3 id="atendimentos">0</h3>
+                <p>Atendimentos Realizados</p>
+            </div>
+            <div class="stat-card">
+                <i class="fas fa-clock"></i>
+                <h3>24/7</h3>
+                <p>Disponibilidade</p>
+            </div>
+            <div class="stat-card">
+                <i class="fas fa-smile"></i>
+                <h3 id="satisfacao">0%</h3>
+                <p>Satisfação</p>
+            </div>
+            <div class="stat-card">
+                <i class="fas fa-bolt"></i>
+                <h3>&lt; 2min</h3>
+                <p>Tempo Médio</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Serviços -->
+    <section class="services-section" id="servicos">
+        <div class="section-header">
+            <h2>Serviços Disponíveis</h2>
+            <p>Nossa IA pode ajudar você com diversos serviços públicos</p>
+        </div>
+        <div class="services-grid">
+            <div class="service-card">
+                <div class="service-icon">
+                    <i class="fas fa-file-alt"></i>
+                </div>
+                <h3>Documentos</h3>
+                <p>Solicite certidões, alvarás e outros documentos</p>
+                <button class="service-btn" data-service="documentos">Acessar</button>
+            </div>
+            <div class="service-card">
+                <div class="service-icon">
+                    <i class="fas fa-money-bill-wave"></i>
+                </div>
+                <h3>Tributos</h3>
+                <p>Consulte e emita guias de IPTU, ISS e taxas</p>
+                <button class="service-btn" data-service="tributos">Acessar</button>
+            </div>
+            <div class="service-card">
+                <div class="service-icon">
+                    <i class="fas fa-heartbeat"></i>
+                </div>
+                <h3>Saúde</h3>
+                <p>Agende consultas e exames na rede pública</p>
+                <button class="service-btn" data-service="saude">Acessar</button>
+            </div>
+            <div class="service-card">
+                <div class="service-icon">
+                    <i class="fas fa-graduation-cap"></i>
+                </div>
+                <h3>Educação</h3>
+                <p>Matrículas e informações sobre escolas</p>
+                <button class="service-btn" data-service="educacao">Acessar</button>
+            </div>
+            <div class="service-card">
+                <div class="service-icon">
+                    <i class="fas fa-tools"></i>
+                </div>
+                <h3>Obras e Serviços</h3>
+                <p>Reporte problemas e acompanhe obras</p>
+                <button class="service-btn" data-service="obras">Acessar</button>
+            </div>
+            <div class="service-card">
+                <div class="service-icon">
+                    <i class="fas fa-bus"></i>
+                </div>
+                <h3>Transporte</h3>
+                <p>Informações sobre transporte público</p>
+                <button class="service-btn" data-service="transporte">Acessar</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Como Funciona -->
+    <section class="how-it-works">
+        <div class="section-header">
+            <h2>Como Funciona a IA</h2>
+            <p>Atendimento inteligente em 3 passos simples</p>
+        </div>
+        <div class="steps-container">
+            <div class="step">
+                <div class="step-number">1</div>
+                <i class="fas fa-comments"></i>
+                <h3>Converse</h3>
+                <p>Descreva sua necessidade em linguagem natural</p>
+            </div>
+            <div class="step-arrow">
+                <i class="fas fa-arrow-right"></i>
+            </div>
+            <div class="step">
+                <div class="step-number">2</div>
+                <i class="fas fa-brain"></i>
+                <h3>IA Processa</h3>
+                <p>Nossa IA entende e busca a melhor solução</p>
+            </div>
+            <div class="step-arrow">
+                <i class="fas fa-arrow-right"></i>
+            </div>
+            <div class="step">
+                <div class="step-number">3</div>
+                <i class="fas fa-check-circle"></i>
+                <h3>Resolva</h3>
+                <p>Receba orientações ou resolva diretamente</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Notícias -->
+    <section class="news-section" id="noticias">
+        <div class="section-header">
+            <h2>Últimas Notícias</h2>
+            <p>Fique por dentro das novidades da cidade</p>
+        </div>
+        <div class="news-grid">
+            <article class="news-card">
+                <div class="news-image">
+                    <i class="fas fa-newspaper"></i>
+                </div>
+                <div class="news-content">
+                    <span class="news-date">31 de Outubro, 2025</span>
+                    <h3>Nova IA implementada no atendimento</h3>
+                    <p>Sistema inteligente reduz tempo de espera em 70%</p>
+                    <a href="#" class="read-more">Ler mais <i class="fas fa-arrow-right"></i></a>
+                </div>
+            </article>
+            <article class="news-card">
+                <div class="news-image">
+                    <i class="fas fa-road"></i>
+                </div>
+                <div class="news-content">
+                    <span class="news-date">28 de Outubro, 2025</span>
+                    <h3>Obras de infraestrutura iniciadas</h3>
+                    <p>Melhorias em vias públicas beneficiam 50 mil pessoas</p>
+                    <a href="#" class="read-more">Ler mais <i class="fas fa-arrow-right"></i></a>
+                </div>
+            </article>
+            <article class="news-card">
+                <div class="news-image">
+                    <i class="fas fa-hospital"></i>
+                </div>
+                <div class="news-content">
+                    <span class="news-date">25 de Outubro, 2025</span>
+                    <h3>Campanha de vacinação ampliada</h3>
+                    <p>Novos postos de saúde disponíveis para atendimento</p>
+                    <a href="#" class="read-more">Ler mais <i class="fas fa-arrow-right"></i></a>
+                </div>
+            </article>
+        </div>
+    </section>
+
+    <!-- Protocolo -->
+    <section class="protocol-section">
+        <div class="protocol-container">
+            <div class="protocol-content">
+                <h2>Consultar Protocolo</h2>
+                <p>Acompanhe o andamento da sua solicitação</p>
+                <div class="protocol-form">
+                    <input type="text" id="protocoloInput" placeholder="Digite o número do protocolo" maxlength="10">
+                    <button id="consultarProtocolo">
+                        <i class="fas fa-search"></i> Consultar
+                    </button>
+                </div>
+                <div id="protocoloResultado" class="protocol-result"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contato -->
+    <section class="contact-section" id="contato">
+        <div class="section-header">
+            <h2>Outros Canais de Atendimento</h2>
+            <p>Estamos disponíveis para ajudar você</p>
+        </div>
+        <div class="contact-grid">
+            <div class="contact-card">
+                <i class="fas fa-phone"></i>
+                <h3>Telefone</h3>
+                <p>156 - Atendimento 24h</p>
+            </div>
+            <div class="contact-card">
+                <i class="fas fa-envelope"></i>
+                <h3>E-mail</h3>
+                <p>atendimento@prefeitura.gov.br</p>
+            </div>
+            <div class="contact-card">
+                <i class="fas fa-map-marker-alt"></i>
+                <h3>Presencial</h3>
+                <p>Seg-Sex: 8h às 17h</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer-prefeitura">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3><i class="fas fa-landmark"></i> Prefeitura Digital</h3>
+                <p>Tecnologia e inovação a serviço do cidadão</p>
+            </div>
+            <div class="footer-section">
+                <h4>Links Rápidos</h4>
+                <ul>
+                    <li><a href="#inicio">Início</a></li>
+                    <li><a href="#servicos">Serviços</a></li>
+                    <li><a href="#noticias">Notícias</a></li>
+                    <li><a href="#contato">Contato</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Redes Sociais</h4>
+                <div class="social-links">
+                    <a href="#"><i class="fab fa-facebook"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-youtube"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 Prefeitura Digital. Todos os direitos reservados.</p>
+        </div>
+    </footer>
+
+    <!-- Botão Voltar ao Topo -->
+    <button class="back-to-top" id="backToTop">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <!-- Chatbot IA (Dialogflow) -->
+    <script src="https://www.gstatic.com/dialogflow-console/fast/messenger/bootstrap.js?v=1"></script>
+    <df-messenger
+        intent="WELCOME"
+        chat-title="Assistente Virtual IA"
+        agent-id="2d00a8aa-26d2-4cb7-b5be-361709b8a0f1"
+        language-code="pt-br"
+        chat-icon="https://cdn-icons-png.flaticon.com/512/4712/4712027.png">
+    </df-messenger>
+
+    <!-- Scripts -->
+    <script src="assets/prefeitura/prefeitura.js"></script>
+</body>
+
+</html>
